@@ -2,6 +2,8 @@
 
 Agente de IA que recebe pedidos do time de CS em linguagem natural, como *"Consulte a Logística Sul e adicione 1.500 créditos extras"*, localiza a empresa pelo nome fantasia, consulta a assinatura e inclui créditos extras de API **só quando as regras de negócio permitem**. Feito com LangChain + LangGraph e exposto por uma API FastAPI, sobre o [SaaS base](https://github.com/fiesc-junior-prado/api-saas) fornecido no curso.
 
+**Vídeo de apresentação (até 5 min):** [assistir no Google Drive](https://drive.google.com/file/d/1_qu3TIdXl5Cb3DuIqdyDFfO6ac8JMzQ9/view?usp=sharing)
+
 ## Arquitetura
 
 Dois serviços locais conversando por HTTP:
